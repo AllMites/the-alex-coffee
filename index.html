@@ -1,0 +1,1113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Alex Coffee | Coffee shop in Parañaque</title>
+    <meta name="description" content="The Alex Coffee — 300 reviews, 4.4★. Located in Parañaque.">
+    <meta name="keywords" content="The Alex Coffee, coffee shop Parañaque">
+
+    <meta property="og:title" content="The Alex Coffee | Coffee shop in Parañaque">
+    <meta property="og:description" content="The Alex Coffee — 300 reviews, 4.4★. Located in Parañaque.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=1600&h=900&fit=crop">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://allmites.github.io/the-alex-coffee/">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script type="application/ld+json" id="seo-jsonld">
+    {
+        "@context": "https://schema.org",
+        "@type": "CafeOrCoffeeShop",
+        "name": "",
+        "image": "",
+        "telephone": "",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "",
+            "addressLocality": "",
+            "addressRegion": "",
+            "addressCountry": "PH"
+        },
+        "url": "",
+        "description": "",
+        "priceRange": "₱"
+    }
+    </script>
+
+    <!-- Playfair Display (editorial headings) + DM Sans (modern body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+
+    <!-- ======================================================================= -->
+    <!-- === EDIT HERE === -->
+    <!--
+         TO RESKIN:
+           Option A (manual): Edit SITE_CONFIG below. Save, open in browser.
+           Option B (automated): Fill config.json, run: node replace.js
+
+         {{TOKEN}} values are replaced by replace.js.
+    -->
+    <script>
+        const SITE_CONFIG = {
+            // 1. BRAND COLORS & FONTS
+            theme: {
+                colors: {
+                    background: "#FFF5E6",      // #FEF3C7 honey amber
+                    text:       "#3D1C02",    // #451A03 deep espresso
+                    accent:     "#C73E1D",  // #78350F coffee brown
+                    surface:    "#FFE8CC", // #FDE68A richer amber
+                    border:     "#E8D5C0"   // #D97706 warm amber line
+                },
+                fonts: {
+                    heading: "'Playfair Display', serif", // 'Playfair Display', serif
+                    body:    "'DM Sans', sans-serif"     // 'DM Sans', sans-serif
+                }
+            },
+
+            // 2. SEO
+            seo: {
+                templateTitle: "The Alex Coffee | Coffee shop in Parañaque",
+                description:   "The Alex Coffee — 300 reviews, 4.4★. Located in Parañaque.",
+                keywords:      "The Alex Coffee, coffee shop Parañaque",
+                city:          "Parañaque",
+                province:      "NCR",
+                phone:         "",
+                image:         "https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=1600&h=900&fit=crop",
+                url: null
+            },
+
+            // 3. NAVIGATION
+            nav: {
+                brandName: "The Alex Coffee",  // e.g. "Kanto Coffee"
+                cta:       "Contact Us",    // e.g. "Book a Table"
+                ctaLink:   "tel:"     // e.g. "#visit"
+            },
+
+            // 4. HERO  (max 4 text elements: eyebrow, headline A+B, tagline, CTA)
+            hero: {
+                eyebrow:   "300 reviews · Parañaque",    // e.g. "Est. 2019 · Parañaque"
+                headlineA: "The Alex Coffee", // line 1
+                headlineB: "Coffee shop", // line 2, shown in italic
+                tagline:   "4.4★ rated coffee shop in Parañaque — 300 reviews.",    // max 20 words
+                ctaText:   "Call Now",   // "See the Menu"
+                ctaLink:   "tel:",   // "#menu"
+                image:     "https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=1600&h=900&fit=crop"
+            },
+
+            // 5. MENU HIGHLIGHTS (4 items)
+            menu: {
+                heading:    "Our Menu",
+                subheading: "Popular items",
+                items: [
+                    { name: "Signature Item", description: "Our most popular", price: "P150", image: "https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=400&h=400&fit=crop" },
+                    { name: "Customer Pick", description: "Crowd favorite", price: "P180", image: "https://images.unsplash.com/photo-1555126634-323283e090fa?w=400&h=400&fit=crop" },
+                    { name: "Chef Special", description: "Recommended", price: "P200", image: "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=400&h=400&fit=crop" },
+                    { name: "Drinks", description: "Beverages", price: "P80", image: "https://images.unsplash.com/photo-1544145945-f90425340c7e?w=400&h=400&fit=crop" }
+                ]
+            },
+
+            // 6. ABOUT
+            about: {
+                headlineA: "About The Alex Coffee", // "A cup is just a cup."
+                headlineB: "A Parañaque destination", // "Until it isn't." (italic)
+                body:      "The Alex Coffee serves great coffee shop in Parañaque. 300 reviews, 4.4★ — come visit!",
+                image:     "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&h=800&fit=crop",
+                year:      ""
+            },
+
+            // 7. GALLERY (6 images)
+            gallery: {
+                heading: "Our Space",
+                images: [
+                    "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&h=800&fit=crop", "https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800&h=800&fit=crop", "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=800&h=800&fit=crop",
+                    "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&h=800&fit=crop", "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&h=800&fit=crop", "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&h=800&fit=crop"
+                ]
+            },
+
+            // 8. HOURS + LOCATION
+            hours: {
+                heading:   "Visit Us",
+                days: [
+                    { label: "Mon - Sat", time: "10:00 AM - 9:00 PM" },
+                    { label: "Sunday", time: "10:00 AM - 8:00 PM" },
+                    { label: "", time: "" }
+                ],
+                address:   " F229+585, Aguirre Ave, Parañaque, 1700 Metro Manila",
+                mapsEmbed: "https://maps.google.com/maps?q=+F229+585,+Aguirre+Ave,+Parañaque,+1700+Metro+Manila&output=embed"
+            },
+
+            // 9. CONTACT
+            contact: {
+                phone:     "",
+                facebook:  "",
+                instagram: ""
+            }
+        };
+    </script>
+    <!-- ======================================================================= -->
+
+    <style>
+        /* ============================================================
+           CSS VARIABLES — injected from SITE_CONFIG by JS
+           ============================================================ */
+        :root {
+            /* palette — JS-injected from SITE_CONFIG */
+            --bg:     #FEF3C7;
+            --text:   #451A03;
+            --accent: #78350F;
+            --surf:   #FDE68A;
+            --bord:   #D97706;
+
+            /* derived ink — always follows the injected palette, never hardcode rgba */
+            --ink-muted:     color-mix(in srgb, var(--text) 62%, transparent);
+            --ink-faint:     color-mix(in srgb, var(--text) 40%, transparent);
+            --line:          color-mix(in srgb, var(--bord) 45%, transparent);
+            /* dark panels (nav, about, footer) use --text as background */
+            --on-dark:       var(--bg);
+            --on-dark-muted: color-mix(in srgb, var(--bg) 62%, transparent);
+            --on-dark-faint: color-mix(in srgb, var(--bg) 40%, transparent);
+            --on-dark-line:  color-mix(in srgb, var(--bg) 14%, transparent);
+
+            /* type scale — 1.25 major third */
+            --fs-2xs:  0.72rem;
+            --fs-xs:   0.8rem;
+            --fs-sm:   0.875rem;
+            --fs-base: 1rem;
+            --fs-md:   1.125rem;
+            --fs-lg:   clamp(1.125rem, 1rem + 0.8vw, 1.45rem);
+            --fs-h3:   clamp(1.75rem, 4vw, 2.75rem);
+            --fs-h2:   clamp(2rem, 5vw, 3.75rem);
+            --fs-h1:   clamp(2.75rem, 7.5vw, 6.5rem);
+
+            /* rhythm */
+            --sec-pad: clamp(4.5rem, 10vw, 7.5rem);
+            --gutter:  clamp(1.5rem, 5vw, 4.5rem);
+
+            --font-h: 'Playfair Display', Georgia, serif;
+            --font-b: 'DM Sans', system-ui, sans-serif;
+            --nav-h:  68px;
+            --r:      4px;
+        }
+
+        /* ============================================================
+           RESET + BASE
+           ============================================================ */
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+        body {
+            background: var(--bg);
+            color: var(--text);
+            font-family: var(--font-b);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+        img { display: block; max-width: 100%; height: auto; }
+        a { color: inherit; text-decoration: none; }
+        button { border: none; cursor: pointer; font-family: var(--font-b); }
+        :focus-visible {
+            outline: 3px solid var(--accent);
+            outline-offset: 3px;
+            border-radius: var(--r);
+        }
+        ::selection { background: var(--accent); color: var(--bg); }
+        section[id] { scroll-margin-top: calc(var(--nav-h) + 12px); }
+        h1, h2, h3 { text-wrap: balance; }
+        a, button { -webkit-tap-highlight-color: transparent; }
+
+        /* ============================================================
+           SCROLL REVEAL — hidden until in view; JS fallback un-hides
+           everything after 1.6s so content can never stay invisible
+           ============================================================ */
+        .reveal {
+            opacity: 0;
+            transform: translateY(18px);
+            transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
+                        transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal.visible { opacity: 1; transform: translateY(0); }
+        @media (prefers-reduced-motion: reduce) {
+            .reveal { opacity: 1; transform: none; transition: none; }
+        }
+
+        /* ============================================================
+           NAVIGATION
+           ============================================================ */
+        .nav {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            z-index: 100;
+            height: var(--nav-h);
+            background: var(--text);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 clamp(1.25rem, 4vw, 3rem);
+        }
+        .nav__brand {
+            font-family: var(--font-h);
+            font-size: clamp(1.05rem, 2vw, 1.3rem);
+            font-weight: 700;
+            color: var(--bg);
+            flex-shrink: 0;
+        }
+        .nav__links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+        .nav__links a {
+            color: var(--on-dark-muted);
+            font-size: var(--fs-sm);
+            font-weight: 500;
+            transition: color 180ms ease;
+        }
+        .nav__links a:hover { color: var(--bg); }
+        @media (max-width: 767px) { .nav__links { display: none; } }
+
+        .nav__cta {
+            display: inline-block;
+            background: var(--accent);
+            color: var(--bg);
+            padding: 0.65rem 1.4rem;
+            border-radius: var(--r);
+            font-size: var(--fs-sm);
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 180ms ease, transform 180ms ease;
+            flex-shrink: 0;
+        }
+        .nav__cta:hover { background: color-mix(in srgb, var(--accent) 78%, #000); transform: translateY(-1px); }
+        .nav__cta:active { transform: translateY(0); }
+
+        .nav__hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            background: none;
+            padding: 4px;
+        }
+        .nav__hamburger span {
+            display: block;
+            width: 22px; height: 2px;
+            background: var(--bg);
+            border-radius: 2px;
+            transition: all 200ms ease;
+        }
+        @media (max-width: 767px) { .nav__hamburger { display: flex; } }
+
+        .nav__drawer {
+            display: none;
+            position: fixed;
+            top: var(--nav-h); left: 0; right: 0;
+            background: var(--text);
+            padding: 1.5rem clamp(1.25rem, 4vw, 3rem) 2rem;
+            z-index: 99;
+        }
+        .nav__drawer.open { display: block; }
+        .nav__drawer ul { list-style: none; display: flex; flex-direction: column; }
+        .nav__drawer a {
+            color: var(--bg);
+            font-size: 1rem;
+            font-weight: 500;
+            display: block;
+            padding: 0.875rem 0;
+            border-bottom: 1px solid var(--on-dark-line);
+        }
+
+        /* ============================================================
+           HERO — asymmetric split (60/40)
+           ============================================================ */
+        .hero {
+            min-height: 100dvh;
+            padding-top: var(--nav-h);
+            display: grid;
+            grid-template-columns: 1fr;
+        }
+        @media (min-width: 768px) {
+            .hero { grid-template-columns: 58% 42%; }
+        }
+
+        .hero__content {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: clamp(2.5rem, 7vw, 5rem) clamp(1.5rem, 5vw, 4.5rem);
+        }
+
+        .hero__eyebrow {
+            font-size: var(--fs-2xs);
+            font-weight: 700;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 1.25rem;
+        }
+
+        .hero__headline {
+            font-family: var(--font-h);
+            font-size: var(--fs-h1);
+            line-height: 1.08; /* italic descenders need clearance */
+            letter-spacing: -0.025em;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.05em;
+        }
+        .hero__headline em {
+            font-style: italic;
+            color: var(--accent);
+        }
+
+        .hero__tagline {
+            font-size: clamp(1rem, 1.4vw, 1.125rem);
+            line-height: 1.65;
+            color: var(--ink-muted);
+            max-width: 38ch;
+            margin-bottom: 2.5rem;
+        }
+
+        .hero__cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: var(--text);
+            color: var(--bg);
+            padding: 0.9rem 2rem;
+            border-radius: var(--r);
+            font-size: var(--fs-base);
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 200ms ease, transform 200ms ease;
+            align-self: flex-start;
+        }
+        .hero__cta svg { transition: transform 200ms ease; }
+        .hero__cta:hover { background: var(--accent); transform: translateY(-2px); }
+        .hero__cta:hover svg { transform: translateX(3px); }
+        .hero__cta:active { transform: translateY(0); }
+        /* hero load cascade — placed after .hero__cta so its `transition` shorthand doesn't reset these delays */
+        .hero__eyebrow  { transition-delay: 0.05s; }
+        .hero__headline { transition-delay: 0.15s; }
+        .hero__tagline  { transition-delay: 0.25s; }
+        .hero__cta      { transition-delay: 0.35s; }
+        .hero__cta:hover, .hero__cta:active { transition-delay: 0s; }
+
+        .hero__image {
+            position: relative;
+            overflow: hidden;
+            min-height: 380px;
+            background: var(--accent);
+        }
+        @media (min-width: 768px) { .hero__image { min-height: unset; } }
+        .hero__image img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* ============================================================
+           MENU — editorial list (not cards)
+           ============================================================ */
+        .menu {
+            background: var(--surf);
+            padding: var(--sec-pad) var(--gutter);
+        }
+        .menu__header {
+            margin-bottom: clamp(2.5rem, 5vw, 4rem);
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+        .menu__heading {
+            font-family: var(--font-h);
+            font-size: var(--fs-h2);
+            line-height: 1.05;
+            letter-spacing: -0.025em;
+        }
+        .menu__subheading {
+            font-size: var(--fs-base);
+            color: var(--ink-muted);
+        }
+        .menu__list { list-style: none; }
+
+        .menu__item {
+            display: grid;
+            grid-template-columns: 2.25rem 1fr auto;
+            align-items: center;
+            gap: 1.25rem;
+            padding: 1.5rem 0;
+            border-top: 1px solid var(--line);
+            cursor: default;
+        }
+        .menu__item:last-child {
+            border-bottom: 1px solid var(--line);
+        }
+        @media (min-width: 640px) {
+            .menu__item { grid-template-columns: 2.75rem 1fr 80px auto; gap: 1.75rem; }
+        }
+
+        .menu__num {
+            font-size: var(--fs-2xs);
+            font-weight: 700;
+            color: var(--ink-faint);
+            letter-spacing: 0.05em;
+        }
+        .menu__info { display: flex; flex-direction: column; gap: 0.2rem; }
+        .menu__name {
+            font-family: var(--font-h);
+            font-size: var(--fs-lg);
+            font-weight: 600;
+            line-height: 1.2;
+        }
+        .menu__desc {
+            font-size: var(--fs-sm);
+            color: var(--ink-muted);
+            line-height: 1.4;
+        }
+
+        .menu__img-wrap {
+            display: none;
+            width: 80px; height: 80px;
+            border-radius: calc(var(--r) * 2);
+            overflow: hidden;
+        }
+        @media (min-width: 640px) { .menu__img-wrap { display: block; } }
+        .menu__img-wrap img {
+            width: 100%; height: 100%;
+            object-fit: cover;
+            transition: transform 400ms ease;
+        }
+        .menu__item:hover .menu__img-wrap img { transform: scale(1.08); }
+
+        .menu__price {
+            font-family: var(--font-h);
+            font-size: clamp(1rem, 2vw, 1.2rem);
+            font-weight: 700;
+            white-space: nowrap;
+        }
+
+        /* ============================================================
+           ABOUT — dark split panel
+           ============================================================ */
+        .about {
+            display: grid;
+            grid-template-columns: 1fr;
+        }
+        @media (min-width: 768px) { .about { grid-template-columns: 1fr 1fr; } }
+
+        .about__image {
+            position: relative;
+            min-height: 420px;
+            overflow: hidden;
+            background: var(--accent);
+        }
+        @media (min-width: 768px) { .about__image { min-height: 560px; } }
+        .about__image img {
+            position: absolute;
+            inset: 0;
+            width: 100%; height: 100%;
+            object-fit: cover;
+        }
+
+        .about__content {
+            background: var(--text);
+            color: var(--bg);
+            padding: clamp(3rem, 8vw, 6rem) clamp(1.5rem, 5vw, 4.5rem);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 1.75rem;
+        }
+        .about__year {
+            font-size: var(--fs-2xs);
+            font-weight: 700;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--on-dark-faint);
+        }
+        .about__heading {
+            font-family: var(--font-h);
+            font-size: var(--fs-h3);
+            line-height: 1.15;
+            letter-spacing: -0.015em;
+        }
+        .about__heading em {
+            font-style: italic;
+            color: var(--surf);
+        }
+        .about__body {
+            font-size: var(--fs-base);
+            line-height: 1.7;
+            color: var(--on-dark-muted);
+            max-width: 38ch;
+        }
+
+        /* ============================================================
+           GALLERY — mosaic grid
+           ============================================================ */
+        .gallery {
+            padding: var(--sec-pad) var(--gutter);
+        }
+        .gallery__header { margin-bottom: clamp(1.75rem, 4vw, 3rem); }
+        .gallery__heading {
+            font-family: var(--font-h);
+            font-size: var(--fs-h2);
+            line-height: 1.05;
+            letter-spacing: -0.025em;
+        }
+
+        .gallery__grid {
+            display: grid;
+            gap: 0.5rem;
+            grid-template-columns: 1fr 1fr;
+        }
+        @media (min-width: 768px) {
+            .gallery__grid {
+                grid-template-columns: repeat(3, 1fr);
+                grid-template-rows: 280px 280px 220px;
+            }
+            /* tile 1: wide hero tile; tile 6: full-width banner row — 6 tiles, no empty cells */
+            .gallery__tile:nth-child(1) { grid-column: 1 / 3; grid-row: 1 / 2; }
+            .gallery__tile:nth-child(6) { grid-column: 1 / -1; }
+        }
+
+        .gallery__tile {
+            overflow: hidden;
+            border-radius: var(--r);
+            background: var(--surf);
+        }
+        .gallery__tile img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            transition: transform 600ms cubic-bezier(0.16, 1, 0.3, 1);
+            display: block;
+        }
+        .gallery__tile:hover img { transform: scale(1.05); }
+        @media (min-width: 768px) {
+            .gallery__tile img { height: 100%; }
+        }
+
+        /* ============================================================
+           VISIT — hours + location
+           ============================================================ */
+        .visit {
+            background: var(--surf);
+            padding: var(--sec-pad) var(--gutter);
+        }
+        .visit__inner {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: clamp(2.5rem, 6vw, 5rem);
+        }
+        @media (min-width: 768px) { .visit__inner { grid-template-columns: 1fr 1fr; } }
+
+        .visit__hours-heading {
+            font-family: var(--font-h);
+            font-size: var(--fs-h3);
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+            margin-bottom: 2rem;
+        }
+        .visit__hours-list { list-style: none; }
+        .visit__hours-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 1rem;
+            padding: 0.875rem 0;
+            border-bottom: 1px solid var(--line);
+        }
+        .visit__hours-list .visit__hours-row:first-child {
+            border-top: 1px solid var(--line);
+        }
+        .visit__day  { font-weight: 600; font-size: var(--fs-sm); }
+        .visit__time { font-size: var(--fs-sm); color: var(--ink-muted); }
+
+        .visit__map { display: flex; flex-direction: column; gap: 1.25rem; }
+        .visit__address {
+            font-size: var(--fs-base);
+            line-height: 1.7;
+            color: var(--ink-muted);
+        }
+        .visit__map-frame {
+            border-radius: calc(var(--r) * 3);
+            overflow: hidden;
+            aspect-ratio: 4 / 3;
+        }
+        .visit__map-frame iframe {
+            width: 100%; height: 100%;
+            border: none;
+            display: block;
+        }
+
+        /* ============================================================
+           FOOTER
+           ============================================================ */
+        .footer {
+            background: var(--text);
+            color: var(--bg);
+            padding: clamp(2.5rem, 6vw, 4rem) clamp(1.5rem, 5vw, 4.5rem);
+        }
+        .footer__inner {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        @media (min-width: 768px) {
+            .footer__inner { grid-template-columns: 2fr 1fr 1fr; align-items: start; }
+        }
+        .footer__brand {
+            font-family: var(--font-h);
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--bg);
+            margin-bottom: 0.625rem;
+        }
+        .footer__tagline {
+            font-size: var(--fs-sm);
+            color: var(--on-dark-faint);
+            line-height: 1.6;
+            max-width: 26ch;
+        }
+        .footer__col-label {
+            font-size: var(--fs-2xs);
+            font-weight: 700;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--on-dark-faint);
+            margin-bottom: 0.875rem;
+        }
+        .footer__links { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
+        .footer__links a {
+            font-size: var(--fs-sm);
+            color: var(--on-dark-muted);
+            transition: color 180ms ease;
+        }
+        .footer__links a:hover { color: var(--bg); }
+
+        .footer__social { display: flex; gap: 0.75rem; margin-top: 0.625rem; }
+        .footer__social a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px; height: 40px;
+            border-radius: var(--r);
+            border: 1px solid var(--on-dark-line);
+            color: var(--on-dark-muted);
+            transition: all 180ms ease;
+        }
+        .footer__social a:hover {
+            border-color: var(--on-dark-muted);
+            color: var(--bg);
+        }
+
+        .footer__divider {
+            border: none;
+            border-top: 1px solid var(--on-dark-line);
+            margin: 2rem auto 1.25rem;
+            max-width: 1200px;
+        }
+        .footer__copy {
+            font-size: var(--fs-xs);
+            color: var(--on-dark-faint);
+            max-width: 1200px;
+            margin: 0 auto;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="nav" aria-label="Main navigation">
+        <a class="nav__brand" href="#" id="nav-brand">The Alex Coffee</a>
+        <ul class="nav__links">
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#visit">Visit</a></li>
+        </ul>
+        <a class="nav__cta" href="tel:" id="nav-cta">Contact Us</a>
+        <button class="nav__hamburger" aria-label="Open menu" aria-expanded="false" id="hamburger">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <div class="nav__drawer" id="nav-drawer" aria-hidden="true">
+        <ul>
+            <li><a href="#menu"  onclick="closeDrawer()">Menu</a></li>
+            <li><a href="#about" onclick="closeDrawer()">About</a></li>
+            <li><a href="#visit" onclick="closeDrawer()">Visit Us</a></li>
+        </ul>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero" aria-label="Hero">
+        <div class="hero__content">
+            <p class="hero__eyebrow reveal" id="hero-eyebrow">300 reviews · Parañaque</p>
+            <h1 class="hero__headline reveal" id="hero-headline">
+                The Alex Coffee<br><em>Coffee shop</em>
+            </h1>
+            <p class="hero__tagline reveal" id="hero-tagline">4.4★ rated coffee shop in Parañaque — 300 reviews.</p>
+            <a class="hero__cta reveal" href="tel:" id="hero-cta">
+                Call Now
+                <svg width="15" height="15" viewBox="0 0 15 15" fill="none" aria-hidden="true">
+                    <path d="M2.5 7.5h10m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </a>
+        </div>
+        <div class="hero__image">
+            <img src="https://placehold.co/900x1100/78350F/FEF3C7?text=%E2%80%8B" id="hero-img" alt="" aria-hidden="true" fetchpriority="high">
+        </div>
+    </section>
+
+    <!-- MENU HIGHLIGHTS -->
+    <section class="menu" id="menu" aria-label="Menu highlights">
+        <div class="menu__header reveal">
+            <h2 class="menu__heading" id="menu-heading">Our Menu</h2>
+            <p class="menu__subheading" id="menu-subheading">Popular items</p>
+        </div>
+        <ul class="menu__list" id="menu-list">
+            <!-- populated by JS from SITE_CONFIG.menu.items -->
+        </ul>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about" aria-label="About">
+        <div class="about__image">
+            <img src="https://placehold.co/800x900/D97706/FEF3C7?text=%E2%80%8B" id="about-img" alt="" aria-hidden="true">
+        </div>
+        <div class="about__content">
+            <p class="about__year reveal" id="about-year"></p>
+            <h2 class="about__heading reveal" id="about-heading">
+                About The Alex Coffee<br><em>A Parañaque destination</em>
+            </h2>
+            <p class="about__body reveal" id="about-body">The Alex Coffee serves great coffee shop in Parañaque. 300 reviews, 4.4★ — come visit!</p>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery" id="gallery" aria-label="Gallery">
+        <div class="gallery__header reveal">
+            <h2 class="gallery__heading" id="gallery-heading">Our Space</h2>
+        </div>
+        <div class="gallery__grid" id="gallery-grid">
+            <!-- populated by JS from SITE_CONFIG.gallery.images -->
+        </div>
+    </section>
+
+    <!-- HOURS + LOCATION -->
+    <section class="visit" id="visit" aria-label="Hours and location">
+        <div class="visit__inner">
+            <div class="reveal">
+                <h2 class="visit__hours-heading" id="visit-heading">Visit Us</h2>
+                <ul class="visit__hours-list" id="hours-list">
+                    <!-- populated by JS -->
+                </ul>
+            </div>
+            <div class="visit__map reveal">
+                <p class="visit__address" id="visit-address">
+                     F229+585, Aguirre Ave, Parañaque, 1700 Metro Manila
+                </p>
+                <div class="visit__map-frame">
+                    <iframe
+                        id="map-iframe"
+                        title="Location map"
+                        src="https://maps.google.com/maps?q=paranaque+city+hall&output=embed"
+                        allowfullscreen
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer" aria-label="Footer">
+        <div class="footer__inner">
+            <div>
+                <div class="footer__brand" id="footer-brand">The Alex Coffee</div>
+                <p class="footer__tagline">Good coffee and good people, every single day.</p>
+            </div>
+            <div>
+                <p class="footer__col-label">Contact</p>
+                <ul class="footer__links">
+                    <li><a href="tel:" id="footer-phone">+63 912 345 6789</a></li>
+                </ul>
+                <div class="footer__social">
+                    <a href="#" id="social-fb" aria-label="Facebook">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                        </svg>
+                    </a>
+                    <a href="#" id="social-ig" aria-label="Instagram">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect x="2" y="2" width="20" height="20" rx="5"/>
+                            <circle cx="12" cy="12" r="4"/>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div>
+                <p class="footer__col-label">Explore</p>
+                <ul class="footer__links">
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#visit">Visit Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <hr class="footer__divider">
+        <span class="footer__copy" id="footer-copy">© 2026 Café. All rights reserved.</span>
+    </footer>
+
+    <script>
+        /* ============================================================
+           HELPERS
+           ============================================================ */
+        function isToken(v) { return !v || String(v).indexOf('{{') === 0; }
+        function setText(id, val) {
+            if (isToken(val)) return;
+            var el = document.getElementById(id);
+            if (el) el.textContent = val;
+        }
+        function setAttr(id, attr, val) {
+            if (isToken(val)) return;
+            var el = document.getElementById(id);
+            if (el) el.setAttribute(attr, val);
+        }
+
+        /* ============================================================
+           APPLY SITE_CONFIG
+           ============================================================ */
+        (function () {
+            var cfg = SITE_CONFIG;
+            var c = cfg.theme.colors;
+            var f = cfg.theme.fonts;
+            var d = document.documentElement;
+
+            // CSS vars
+            if (!isToken(c.background)) d.style.setProperty('--bg',     c.background);
+            if (!isToken(c.text))       d.style.setProperty('--text',   c.text);
+            if (!isToken(c.accent))     d.style.setProperty('--accent', c.accent);
+            if (!isToken(c.surface))    d.style.setProperty('--surf',   c.surface);
+            if (!isToken(c.border))     d.style.setProperty('--bord',   c.border);
+            if (!isToken(f.heading))    d.style.setProperty('--font-h', f.heading);
+            if (!isToken(f.body))       d.style.setProperty('--font-b', f.body);
+
+            // Nav
+            var brand = isToken(cfg.nav.brandName) ? 'Café' : cfg.nav.brandName;
+            setText('nav-brand', cfg.nav.brandName);
+            if (!isToken(cfg.nav.cta))     setText('nav-cta', cfg.nav.cta);
+            if (!isToken(cfg.nav.ctaLink)) setAttr('nav-cta', 'href', cfg.nav.ctaLink);
+
+            // Hero
+            setText('hero-eyebrow', cfg.hero.eyebrow);
+            setText('hero-tagline', cfg.hero.tagline);
+            if (!isToken(cfg.hero.ctaText)) {
+                var ctaEl = document.getElementById('hero-cta');
+                if (ctaEl) {
+                    // preserve the SVG arrow
+                    var svg = ctaEl.querySelector('svg');
+                    ctaEl.textContent = cfg.hero.ctaText + ' ';
+                    if (svg) ctaEl.appendChild(svg);
+                }
+            }
+            if (!isToken(cfg.hero.ctaLink)) setAttr('hero-cta', 'href', cfg.hero.ctaLink);
+            if (!isToken(cfg.hero.headlineA)) {
+                var hl = document.getElementById('hero-headline');
+                if (hl) {
+                    var b = isToken(cfg.hero.headlineB) ? '' : cfg.hero.headlineB;
+                    hl.innerHTML = cfg.hero.headlineA + (b ? '<br><em>' + b + '</em>' : '');
+                }
+            }
+            if (!isToken(cfg.hero.image)) {
+                var hi = document.getElementById('hero-img');
+                if (hi) { hi.src = cfg.hero.image; hi.alt = brand + ' interior'; hi.removeAttribute('aria-hidden'); }
+            }
+
+            // Menu
+            setText('menu-heading',    cfg.menu.heading);
+            setText('menu-subheading', cfg.menu.subheading);
+            var menuList = document.getElementById('menu-list');
+            var defaultItems = [
+                { name: 'Kape Barako',     description: 'Bold Batangas blend, no frills.',       price: '₱120' },
+                { name: 'Kape Latte',      description: 'Smooth and creamy, just right.',        price: '₱145' },
+                { name: 'Matcha Latte',    description: 'Japanese matcha, locally brewed.',      price: '₱160' },
+                { name: 'Mocha Champorado',description: 'Filipino chocolate rice, coffee twist.',price: '₱155' }
+            ];
+            var items = cfg.menu.items.filter(function(it) { return !isToken(it.name); });
+            if (!items.length) items = defaultItems;
+            items.slice(0, 4).forEach(function (item, i) {
+                var li  = document.createElement('li');
+                li.className = 'menu__item reveal';
+                li.style.transitionDelay = (i * 0.06) + 's';  // stagger cascade
+                var num = ('0' + (i + 1)).slice(-2);
+                var src = (!item.image || isToken(item.image))
+                    ? 'https://placehold.co/160x160/78350F/FEF3C7?text=%E2%80%8B'
+                    : item.image;
+                li.innerHTML =
+                    '<span class="menu__num">' + num + '</span>' +
+                    '<div class="menu__info">' +
+                        '<span class="menu__name">' + item.name + '</span>' +
+                        (item.description && !isToken(item.description)
+                            ? '<span class="menu__desc">' + item.description + '</span>' : '') +
+                    '</div>' +
+                    '<div class="menu__img-wrap">' +
+                        '<img src="' + src + '" alt="' + item.name + '" loading="lazy">' +
+                    '</div>' +
+                    '<span class="menu__price">' + (isToken(item.price) ? '' : item.price) + '</span>';
+                menuList.appendChild(li);
+            });
+
+            // About
+            if (!isToken(cfg.about.year)) setText('about-year', 'Since ' + cfg.about.year);
+            setText('about-body', cfg.about.body);
+            if (!isToken(cfg.about.headlineA)) {
+                var ah = document.getElementById('about-heading');
+                if (ah) {
+                    var ab = isToken(cfg.about.headlineB) ? '' : cfg.about.headlineB;
+                    ah.innerHTML = cfg.about.headlineA + (ab ? '<br><em>' + ab + '</em>' : '');
+                }
+            }
+            if (!isToken(cfg.about.image)) {
+                var ai = document.getElementById('about-img');
+                if (ai) { ai.src = cfg.about.image; ai.alt = 'Inside ' + brand; ai.removeAttribute('aria-hidden'); }
+            }
+
+            // Gallery
+            setText('gallery-heading', cfg.gallery.heading);
+            var grid = document.getElementById('gallery-grid');
+            var galColors = ['78350F/FEF3C7','451A03/FDE68A','D97706/451A03','78350F/FDE68A','451A03/FEF3C7','D97706/FEF3C7'];
+            var galSizes  = ['800x280','400x280','400x280','400x280','400x280','400x280'];
+            cfg.gallery.images.forEach(function (src, i) {
+                var tile = document.createElement('div');
+                tile.className = 'gallery__tile reveal';
+                tile.style.transitionDelay = (i * 0.05) + 's';  // stagger cascade
+                var imgSrc = isToken(src)
+                    ? 'https://placehold.co/' + galSizes[i] + '/' + galColors[i] + '?text=%E2%80%8B'
+                    : src;
+                tile.innerHTML = '<img src="' + imgSrc + '" alt="Gallery photo ' + (i + 1) + '" loading="lazy">';
+                grid.appendChild(tile);
+            });
+
+            // Hours
+            setText('visit-heading', cfg.hours.heading);
+            var hoursList   = document.getElementById('hours-list');
+            var defaultDays = [
+                { label: 'Mon - Fri', time: '7:00 AM - 8:00 PM' },
+                { label: 'Saturday',  time: '8:00 AM - 9:00 PM' },
+                { label: 'Sunday',    time: '9:00 AM - 6:00 PM' }
+            ];
+            var days = cfg.hours.days.filter(function(day) { return !isToken(day.label); });
+            if (!days.length) days = defaultDays;
+            days.forEach(function (day) {
+                var li = document.createElement('li');
+                li.className = 'visit__hours-row';
+                li.innerHTML =
+                    '<span class="visit__day">'  + day.label + '</span>' +
+                    '<span class="visit__time">' + (isToken(day.time) ? '' : day.time) + '</span>';
+                hoursList.appendChild(li);
+            });
+            if (!isToken(cfg.hours.address)) {
+                var addrEl = document.getElementById('visit-address');
+                if (addrEl) addrEl.innerHTML = cfg.hours.address.replace(',', ',<br>');
+            }
+            if (!isToken(cfg.hours.mapsEmbed)) setAttr('map-iframe', 'src', cfg.hours.mapsEmbed);
+
+            // Footer
+            setText('footer-brand', cfg.nav.brandName);
+            if (!isToken(cfg.contact.phone)) {
+                var ph = document.getElementById('footer-phone');
+                if (ph) { ph.textContent = cfg.contact.phone; ph.href = 'tel:' + cfg.contact.phone; }
+            }
+            if (!isToken(cfg.contact.facebook))  setAttr('social-fb', 'href', cfg.contact.facebook);
+            if (!isToken(cfg.contact.instagram)) setAttr('social-ig', 'href', cfg.contact.instagram);
+            setText('footer-copy', '© ' + new Date().getFullYear() + ' ' + brand + '. All rights reserved.');
+
+            // SEO
+            var seo     = cfg.seo;
+            var city    = !isToken(seo.city)     ? seo.city     : 'Paranaque';
+            var prov    = !isToken(seo.province) ? seo.province : 'NCR';
+            var title   = !isToken(seo.templateTitle)
+                ? seo.templateTitle
+                : brand + ' | Coffee Shop in ' + city;
+            var desc    = !isToken(seo.description)
+                ? seo.description
+                : 'Visit ' + brand + ' in ' + city + ', ' + prov + '. Premium coffee brewed fresh daily.';
+            var keywords = !isToken(seo.keywords)
+                ? seo.keywords
+                : 'cafe, coffee shop, ' + city.toLowerCase() + ', kape, local coffee';
+
+            document.title = title;
+            document.querySelector('meta[name="description"]').content = desc;
+            document.querySelector('meta[name="keywords"]').content    = keywords;
+            document.querySelector('meta[property="og:title"]').content       = title;
+            document.querySelector('meta[property="og:description"]').content = desc;
+            if (!isToken(seo.image)) document.querySelector('meta[property="og:image"]').content = seo.image;
+            if (seo.url)             document.querySelector('meta[property="og:url"]').content   = seo.url;
+
+            try {
+                var ld = JSON.parse(document.getElementById('seo-jsonld').textContent);
+                ld.name = brand; ld.description = desc;
+                if (!isToken(cfg.contact.phone)) ld.telephone = cfg.contact.phone;
+                if (!isToken(seo.image)) ld.image = seo.image;
+                if (seo.url)             ld.url   = seo.url;
+                if (!isToken(cfg.hours.address)) {
+                    var parts = cfg.hours.address.split(',');
+                    ld.address.streetAddress  = (parts[0] || '').trim();
+                    ld.address.addressLocality = city;
+                    ld.address.addressRegion   = prov;
+                }
+                document.getElementById('seo-jsonld').textContent = JSON.stringify(ld, null, 2);
+            } catch (e) { /* skip on malformed JSON-LD */ }
+        })();
+
+        /* ============================================================
+           SCROLL REVEAL — IntersectionObserver
+           ============================================================ */
+        (function () {
+            if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+            var io = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        io.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1, rootMargin: '0px 0px -28px 0px' });
+            document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+            // safety net: never leave content hidden (slow loads, IO edge cases)
+            setTimeout(function () {
+                document.querySelectorAll('.reveal:not(.visible)').forEach(function (el) { el.classList.add('visible'); });
+            }, 1600);
+        })();
+
+        /* ============================================================
+           MOBILE NAV
+           ============================================================ */
+        (function () {
+            var btn    = document.getElementById('hamburger');
+            var drawer = document.getElementById('nav-drawer');
+            if (!btn || !drawer) return;
+            btn.addEventListener('click', function () {
+                var open = drawer.classList.toggle('open');
+                btn.setAttribute('aria-expanded', String(open));
+                drawer.setAttribute('aria-hidden',  String(!open));
+            });
+        })();
+
+        function closeDrawer() {
+            var drawer = document.getElementById('nav-drawer');
+            var btn    = document.getElementById('hamburger');
+            if (drawer) { drawer.classList.remove('open'); drawer.setAttribute('aria-hidden', 'true'); }
+            if (btn)    btn.setAttribute('aria-expanded', 'false');
+        }
+    </script>
+</body>
+</html>
